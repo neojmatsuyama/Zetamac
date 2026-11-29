@@ -1,5 +1,5 @@
 // Offline cache. Bump VERSION whenever any app file changes.
-const VERSION = 'zetamac-v2';
+const VERSION = 'zetamac-v3';
 const FILES = [
   './',
   'index.html',
@@ -27,7 +27,8 @@ self.addEventListener('activate', (e) => {
 self.addEventListener('fetch', (e) => {
   if (e.request.method !== 'GET') return;
   e.respondWith(
-    fetch(e.request)
+    // no-cache: always check GitHub for a newer copy instead of trusting the browser's HTTP cache
+    fetch(e.request, { cache: 'no-cache' })
       .then((res) => {
         const copy = res.clone();
         caches.open(VERSION).then((c) => c.put(e.request, copy)).catch(() => {});

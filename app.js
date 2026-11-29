@@ -319,7 +319,7 @@
       else if ($('screen-end').classList.contains('active')) { e.preventDefault(); $('btn-again').click(); }
       return;
     }
-    if (/^[0-9]$/.test(e.key)) press(e.key);
+    if (/^[0-9]$/.test(e.key)) { document.body.classList.add('keyboard'); press(e.key); }
     else if (e.key === 'Backspace') press('B');
     else if (e.key === 'Escape') press('C');
     else return;

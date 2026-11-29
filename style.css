@@ -150,25 +150,30 @@ select {
 /* Keyboard hints only appear on computers */
 .kbd-hint { display: none; color: var(--muted); font-size: 14px; text-align: center; }
 
-/* Desktop / laptop: mouse + keyboard */
-@media (hover: hover) and (pointer: fine) {
+/* Wide screens (computers, tablets): centered column layout */
+@media (min-width: 700px) {
   .screen { width: 100%; max-width: 620px; margin: 0 auto; }
   #screen-settings.active, #screen-history.active { height: auto; min-height: 100dvh; padding-top: 32px; padding-bottom: 32px; }
   .settings-scroll { flex: none; overflow: visible; }
   .bottom-bar { padding-top: 4px; }
   .bottom-bar .primary { max-width: 260px; display: block; margin: 0 auto; }
-  .kbd-hint { display: block; margin-top: 8px; }
-
-  .keypad { display: none; }
   .status { padding-top: 28px; font-size: 19px; }
-  .problem-area { padding-bottom: 12vh; }
   .problem { font-size: 72px; }
   .answer { font-size: 60px; min-width: 4.5ch; }
-
   .end-wrap { max-width: 440px; width: 100%; margin: 0 auto; }
   .primary:hover { filter: brightness(1.08); }
   .secondary:hover { border-color: var(--muted); }
 }
+
+/* Keyboard play: computers with a mouse, or any device once a physical key is typed */
+@media (hover: hover) and (pointer: fine) {
+  .keypad { display: none; }
+  .kbd-hint { display: block; margin-top: 8px; }
+  .problem-area { padding-bottom: 12vh; }
+}
+body.keyboard .keypad { display: none; }
+body.keyboard .kbd-hint { display: block; margin-top: 8px; }
+body.keyboard .problem-area { padding-bottom: 12vh; }
 
 /* Hide number spinners so 3-digit values fit */
 input[type="number"] { -moz-appearance: textfield; appearance: textfield; }
