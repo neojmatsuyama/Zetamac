@@ -312,7 +312,13 @@
   keypad.addEventListener('contextmenu', (e) => e.preventDefault());
 
   document.addEventListener('keydown', (e) => {
-    if (!game.running) return;
+    if (!game.running) {
+      // Desktop shortcuts: Enter starts from settings or replays from the results screen.
+      if (e.key !== 'Enter' || e.target.tagName === 'BUTTON' || e.target.tagName === 'SELECT') return;
+      if ($('screen-settings').classList.contains('active')) { e.preventDefault(); startGame(); }
+      else if ($('screen-end').classList.contains('active')) { e.preventDefault(); $('btn-again').click(); }
+      return;
+    }
     if (/^[0-9]$/.test(e.key)) press(e.key);
     else if (e.key === 'Backspace') press('B');
     else if (e.key === 'Escape') press('C');

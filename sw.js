@@ -1,5 +1,5 @@
 // Offline cache. Bump VERSION whenever any app file changes.
-const VERSION = 'zetamac-v1';
+const VERSION = 'zetamac-v2';
 const FILES = [
   './',
   'index.html',

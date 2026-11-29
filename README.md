@@ -1,6 +1,6 @@
 # Zetamac for iPhone
 
-A fast mental-math drill in the style of the classic [Zetamac arithmetic game](https://arithmetic.zetamac.com/), built for iPhone. Solve as many problems as you can in 120 seconds.
+A fast mental-math drill in the style of the classic [Zetamac arithmetic game](https://arithmetic.zetamac.com/), built for iPhone. It also works on a computer. Solve as many problems as you can in 120 seconds.
 
 ### ▶ [Play now: neojmatsuyama.github.io/Zetamac](https://neojmatsuyama.github.io/Zetamac/)
 
@@ -31,6 +31,7 @@ You can switch each operation on or off and change every range on the settings s
 ## Features
 
 - **Built for the phone:** an on-screen number pad, so the iOS keyboard never covers the problem
+- **Works on a computer too:** the same link switches to a keyboard layout, where you type answers and press Enter to start or replay
 - **Score history:** your best, average and a trend chart for each settings combination
 - **Feedback:** a green flash and a haptic tap (iOS 18+) on each correct answer, which you can turn off
 - **Works offline** once installed, and follows your phone's light or dark mode
@@ -42,7 +43,7 @@ You can switch each operation on or off and change every range on the settings s
 2. Tap **Share**, then **Add to Home Screen**.
 3. Launch it from the home screen icon to get the full-screen app.
 
-On Android, open the link in Chrome and choose **Install app** or **Add to Home screen**. On a computer, it runs in any browser, and you can type answers on your keyboard.
+On Android, open the link in Chrome and choose **Install app** or **Add to Home screen**. On a computer, just open the link: the keypad disappears and you type answers on your keyboard.
 
 ## Development
 
